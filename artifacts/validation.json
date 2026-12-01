@@ -1,0 +1,36 @@
+{
+  "status": "reference prototype; enterprise directive remains open",
+  "tests": 20,
+  "deliver_pass": true,
+  "uni_score": 73.0,
+  "uni_threshold": 80,
+  "uni_pass": false,
+  "uni_caveats": [
+    "Licensing adapter scans unrelated parent repository despite Vex context",
+    "Poka prerequisite rejects unsupported lwoodz tool name",
+    "Scrawny has no HEAD in empty isolated analysis context",
+    "Production panic findings removed; remaining assertions are tests",
+    "Observability, portability, licensing and governance findings remain open"
+  ],
+  "cli": {
+    "exit_code": 0,
+    "stdout": "outputs=[120, 120] ticks=5 operations=81",
+    "sha256": "c34f17007f4e43ea06c9db8653a5d0a70bb61013fafd787fa6dc911b91c02813"
+  },
+  "artifact": {
+    "path": "artifacts/factorial.vex",
+    "bytes": 535
+  },
+  "source_sha256": {
+    "src/builder.rs": "f91dbec76457b46161f204dd9b94ef94c1d165267b347c9f8629b690845313fe",
+    "src/demo.rs": "c9bbfc417bef7d5a43a597eb5a3d92910cf74482238b2438dcb9bcf1f4bd16e3",
+    "src/format.rs": "973b365e6efe57a10528ba7a81ae0ac419584e0dc664294cf594dcc8024f312c",
+    "src/inspect.rs": "f44ece415076b8cfc5283ca102a7af224a4a674ad4d6b3ca00892802e7020e99",
+    "src/lib.rs": "080c17c2d8da5f7e4f028831ade3c6ce8fc00dcb0da029e7dccafa431349a792",
+    "src/main.rs": "4bb86759ff7427c2308a3cedfe6787f4cd1c3b462efc9d62345109f13241ab5b",
+    "src/model.rs": "26170ec4349d64e4290b08de137c2cb7b4a6f12b40f18408e5587ea868e29ca6",
+    "src/opt.rs": "5053cb7942638f3f7283bcee17d54c690f3c8b3f36bc805b2f1964d04390a44f",
+    "src/runtime.rs": "1f81f7ecad6b48ca0595d0b66297b53cf26a66a69f95494a9416e53f75bbad6f",
+    "src/verify.rs": "7ee523595cfea498312585443e03ab6e60ce92f3a062931de778d8a9877aa796"
+  }
+}

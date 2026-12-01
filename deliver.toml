@@ -1,0 +1,27 @@
+[[file]]
+path = "docs/semantics.md"
+min_size_bytes = 2000
+
+[[file]]
+path = "docs/binary.md"
+min_size_bytes = 1000
+
+[[file]]
+path = "src/runtime.rs"
+forbid_regex = ["unimplemented!", "todo!"]
+
+[[command]]
+name = "conformance and malformed input tests"
+cmd = ["cargo", "test", "--offline", "--all-targets"]
+timeout_secs = 120
+stdout_contains = ["test result: ok"]
+
+[[command]]
+name = "format"
+cmd = ["cargo", "fmt", "--all", "--", "--check"]
+timeout_secs = 30
+
+[[command]]
+name = "clippy"
+cmd = ["cargo", "clippy", "--offline", "--all-targets", "--", "-D", "warnings"]
+timeout_secs = 120

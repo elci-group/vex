@@ -1,0 +1,17 @@
+[package]
+name = "vex"
+version = "0.1.1"
+edition = "2021"
+description = "Experimental machine-native dependency and state transformation language"
+publish = false
+license = "MIT"
+
+# Deliberately isolated from the unrelated workspace above this directory.
+[workspace]
+members = ["."]
+
+[dependencies]
+sha2 = "0.10.9"
+
+[lints.rust]
+unsafe_code = "forbid"

@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "name": "file: docs/semantics.md",
+      "pass": true,
+      "kind": "file",
+      "message": "OK (9879 bytes)"
+    },
+    {
+      "name": "file: docs/binary.md",
+      "pass": true,
+      "kind": "file",
+      "message": "OK (4582 bytes)"
+    },
+    {
+      "name": "file: src/runtime.rs",
+      "pass": true,
+      "kind": "file",
+      "message": "OK (5483 bytes)"
+    },
+    {
+      "name": "conformance and malformed input tests",
+      "pass": true,
+      "kind": "command",
+      "message": "OK (exit 0, 251 ms)"
+    },
+    {
+      "name": "format",
+      "pass": true,
+      "kind": "command",
+      "message": "OK (exit 0, 101 ms)"
+    },
+    {
+      "name": "clippy",
+      "pass": true,
+      "kind": "command",
+      "message": "OK (exit 0, 151 ms)"
+    }
+  ],
+  "duration_ms": 505
+}

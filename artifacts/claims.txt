@@ -1,0 +1,1 @@
+Implemented an experimental Vex reference prototype in /home/sal/vex. Deliver passed its test, format, and Clippy checks. The factorial binary returned outputs=[120, 120] ticks=5 operations=81. The full uni gate failed with 73/100; enterprise milestones remain open.
